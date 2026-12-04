@@ -35,7 +35,6 @@ class MainActivity : ComponentActivity() {
             showGallery()
         }
 
-    private val folderPicker =
     implementation("androidx.documentfile:documentfile:1.0.1")
         registerForActivityResult(ActivityResultContracts.OpenDocumentTree()) { uri ->
             if (uri != null) {
