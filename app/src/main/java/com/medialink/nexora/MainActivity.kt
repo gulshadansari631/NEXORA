@@ -231,6 +231,7 @@ private val folderPicker =
                 } else -1
 
                 while (cursor.moveToNext()) {
+                    if (grid.childCount >= 60) break
                     val id = cursor.getLong(idColumn)
                     val itemUri = Uri.withAppendedPath(collection, id.toString())
 
