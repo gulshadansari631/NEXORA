@@ -28,7 +28,7 @@ class MainActivity : ComponentActivity() {
 
     private var selectedView = "All Media"
     private var hiddenFolderUri: Uri? = null
-
+    private lateinit var content: LinearLayout
     private val mediaPermissionLauncher =
         registerForActivityResult(ActivityResultContracts.RequestMultiplePermissions()) {
             showGallery()
