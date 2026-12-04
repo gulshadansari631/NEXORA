@@ -1,6 +1,7 @@
 
 package com.medialink.nexora
 
+<uses-permission android:name="android.permission.READ_MEDIA_VIDEO" />
 import android.Manifest
 import android.content.Intent
 import android.content.pm.PackageManager
@@ -36,6 +37,7 @@ class MainActivity : ComponentActivity() {
         }
 
     private val folderPicker =
+    implementation("androidx.documentfile:documentfile:1.0.1")
         registerForActivityResult(ActivityResultContracts.OpenDocumentTree()) { uri ->
             if (uri != null) {
                 val flags = Intent.FLAG_GRANT_READ_URI_PERMISSION or
