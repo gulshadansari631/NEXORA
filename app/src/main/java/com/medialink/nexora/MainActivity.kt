@@ -2,7 +2,6 @@
 package com.medialink.nexora
 
 import android.Manifest
-import android.app.Activity
 import android.os.Build
 import android.os.Bundle
 import android.provider.MediaStore
@@ -11,10 +10,11 @@ import android.widget.Button
 import android.widget.LinearLayout
 import android.widget.TextView
 import android.widget.Toast
+import androidx.activity.ComponentActivity
 import androidx.activity.result.contract.ActivityResultContracts
 import androidx.core.content.ContextCompat
 
-class MainActivity : Activity() {
+class MainActivity : ComponentActivity() {
 
     private lateinit var resultText: TextView
 
@@ -110,6 +110,7 @@ class MainActivity : Activity() {
             resultText.text = "Accessible photos: $count"
         } else {
             resultText.text = "Photo permission was not granted."
+
             Toast.makeText(
                 this,
                 "Please allow photo access to continue.",
