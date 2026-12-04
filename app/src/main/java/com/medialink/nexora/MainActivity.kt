@@ -25,8 +25,7 @@ import androidx.core.content.ContextCompat
 import androidx.documentfile.provider.DocumentFile
 
 class MainActivity : ComponentActivity() {
-    
-<uses-permission android:name="android.permission.READ_MEDIA_VIDEO" />
+
     private var selectedView = "All Media"
     private var hiddenFolderUri: Uri? = null
 
