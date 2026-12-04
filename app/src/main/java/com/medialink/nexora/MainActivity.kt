@@ -34,7 +34,6 @@ class MainActivity : ComponentActivity() {
             showGallery()
         }
 
-    implementation("androidx.documentfile:documentfile:1.0.1")
         registerForActivityResult(ActivityResultContracts.OpenDocumentTree()) { uri ->
             if (uri != null) {
                 val flags = Intent.FLAG_GRANT_READ_URI_PERMISSION or
