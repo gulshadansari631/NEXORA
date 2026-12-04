@@ -1,7 +1,6 @@
 
 package com.medialink.nexora
 
-<uses-permission android:name="android.permission.READ_MEDIA_VIDEO" />
 import android.Manifest
 import android.content.Intent
 import android.content.pm.PackageManager
