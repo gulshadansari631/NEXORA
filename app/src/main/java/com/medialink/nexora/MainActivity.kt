@@ -26,7 +26,6 @@ import androidx.documentfile.provider.DocumentFile
 
 class MainActivity : ComponentActivity() {
 
-    private lateinit var content: LinearLayout
     private var selectedView = "All Media"
     private var hiddenFolderUri: Uri? = null
 
